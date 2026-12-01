@@ -39,8 +39,8 @@ const ROLES = [
 const STATS = [
   {value: 8.5, decimals: 1, suffix: '+', label: 'Years of experience'},
   {value: 7, suffix: '', label: 'Companies'},
-  {value: 4, suffix: '', label: 'Enterprise apps led at Niveus'},
-  {value: 4, suffix: '', label: 'Personal projects'},
+  {value: 98.5, decimals: 1, suffix: '%', label: 'API performance & reliability'},
+  {value: 100, suffix: '%', label: 'On-time project delivery'},
 ];
 
 const SKILLS = [
@@ -72,7 +72,7 @@ const SKILLS = [
   {
     icon: SparkIcon,
     title: 'AI, LLMs, RAG & MCP',
-    text: 'LLM apps, RAG pipelines, MCP servers and tools, Hugging Face models, embeddings and vector search.',
+    text: 'LLM apps, RAG pipelines, AI agents and MCP tools with LangChain, LangGraph, Ollama and Hugging Face.',
   },
 ];
 

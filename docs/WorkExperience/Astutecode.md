@@ -36,6 +36,8 @@ sidebar_position: 2
 ## Technologies and Tools Used
 
 - Front-end: Vue.js, HTML, CSS, JavaScript
-- Back-end: Node.js
+- Back-end: Node.js, Express.js, REST APIs
+- Database: MySQL
+- CI/CD & Cloud: Jenkins, GitLab CI/CD, GCP (App Engine, Cloud SQL, Cloud Storage), Docker
 - Development Tools: Git
 

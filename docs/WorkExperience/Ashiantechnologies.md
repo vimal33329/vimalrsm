@@ -64,5 +64,6 @@ Project Link: [NMCP](http://nmcp.ac.in)
 - Database: MySQL
 - ORM: Sequelize
 - Templating Engine: EJS
+- CI/CD & Cloud: Jenkins, GitLab CI/CD, GCP (App Engine, Cloud SQL, Cloud Storage), Docker
 - Development Tools: Git
 
