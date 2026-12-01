@@ -47,8 +47,10 @@ sidebar_position: 1
 
 ## Technologies and Tools Used
 
-- Programming Languages: PHP, JavaScript
-- Frameworks: CodeIgniter
+- Programming Languages: PHP, JavaScript, Python
+- Frameworks: Laravel, CodeIgniter
+- Database: MySQL
+- CI/CD: Jenkins, GitLab CI/CD, Docker
 - Front-end: HTML, CSS, JavaScript
 - Development Tools: Git
 

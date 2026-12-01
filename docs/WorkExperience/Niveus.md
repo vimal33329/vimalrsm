@@ -12,7 +12,7 @@ sidebar_position: 7
 
 ## Core Tech Stack
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
 
 ## Key Responsibilities
 
@@ -30,7 +30,7 @@ sidebar_position: 7
 
 ### Chairman App — Aditya Birla Group (Mobile App)
 
-**Tech Stack:** Node.js, Express.js, SSO, MySQL, GitLab CI/CD, GCP (App Engine, Cloud SQL, Cloud Storage), REST APIs, Docker
+**Tech Stack:** Node.js, Express.js, Nest.js, Next.js, SSO, PostgreSQL, GitLab CI/CD, GCP (App Engine, Cloud SQL, Cloud Storage), REST APIs, Docker, Microservices Architecture
 
 - Lead the development of RESTful APIs consumed by the mobile application.
 - Implement SSO and token-based authentication for secure access across mobile and web platforms.
@@ -40,7 +40,7 @@ sidebar_position: 7
 
 ### Birla Opus — Aditya Birla Group (Web)
 
-**Tech Stack:** Node.js, Express.js, MySQL, Jenkins, GitLab CI/CD, GCP (App Engine, Cloud SQL, Cloud Storage), REST APIs, Docker
+**Tech Stack:** Node.js, Express.js, PostgreSQL, Jenkins, GitLab CI/CD, GCP (App Engine, Cloud SQL, Cloud Storage), REST APIs, Docker, AI, RAG, MCP
 
 - Develop and maintain RESTful APIs to support mobile and web applications using Node.js and Express.js.
 - Integrate AI image generation endpoints; handle API calls, response parsing, and error management.
