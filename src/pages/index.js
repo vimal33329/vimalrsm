@@ -32,6 +32,7 @@ const ROLES = [
   'Python & FastAPI developer',
   'Ruby on Rails developer',
   'Mentor and code reviewer',
+  'LLM, RAG & MCP engineer',
   'GenAI-assisted engineer',
 ];
 
@@ -70,8 +71,8 @@ const SKILLS = [
   },
   {
     icon: SparkIcon,
-    title: 'AI & Modern Engineering',
-    text: 'Generative AI, LLMs, RAG, embeddings, vector search and AI-assisted development.',
+    title: 'AI, LLMs, RAG & MCP',
+    text: 'LLM apps, RAG pipelines, MCP servers and tools, Hugging Face models, embeddings and vector search.',
   },
 ];
 
@@ -116,7 +117,7 @@ const PROJECTS = [
   },
 ];
 
-const ORBIT = ['GCP', 'NestJS', 'Python', 'FastAPI', 'Rails', 'Node.js', 'React', 'Docker'];
+const ORBIT = ['GCP', 'NestJS', 'Python', 'FastAPI', 'Rails', 'LLM', 'RAG', 'MCP', 'Node.js', 'Docker'];
 
 function usePrefersReducedMotion() {
   const [reduced, setReduced] = useState(false);
@@ -302,7 +303,7 @@ function Hero() {
           <p className={clsx(styles.heroLead, styles.fadeUp)} style={{animationDelay: '240ms'}}>
             I design and lead secure, scalable cloud platforms on Google Cloud: Node.js, NestJS,
             Python/FastAPI and Ruby on Rails services, REST APIs and CI/CD for enterprise banking
-            and consumer apps.
+            and consumer apps, plus LLM features built with RAG, MCP and Hugging Face.
           </p>
           <p className={clsx(styles.heroMeta, styles.fadeUp)} style={{animationDelay: '300ms'}}>
             <PinIcon size={18} /> Mangaluru, Karnataka, India
@@ -477,7 +478,7 @@ export default function Home() {
   return (
     <Layout
       title="Cloud Specialist & Full Stack Lead"
-      description="Vimal Raj S: Cloud Specialist and Full Stack Lead with 8.5+ years building secure, scalable GCP platforms with Node.js, Python/FastAPI and Ruby on Rails.">
+      description="Vimal Raj S: Cloud Specialist and Full Stack Lead with 8.5+ years building secure, scalable GCP platforms with Node.js, Python/FastAPI and Ruby on Rails, plus LLM, RAG, MCP and Hugging Face AI work.">
       <Hero />
       <main>
         <Stats />
