@@ -29,6 +29,8 @@ const ROLES = [
   'Cloud Specialist on GCP',
   'Full Stack Lead',
   'NestJS microservices architect',
+  'Python & FastAPI developer',
+  'Ruby on Rails developer',
   'Mentor and code reviewer',
   'GenAI-assisted engineer',
 ];
@@ -49,7 +51,7 @@ const SKILLS = [
   {
     icon: ServerIcon,
     title: 'Backend & REST APIs',
-    text: 'Node.js, NestJS, Express, Redis, JWT and SSO auth, Socket.io for real-time features.',
+    text: 'Node.js, NestJS, Python, FastAPI, Ruby on Rails, Express, Redis, JWT and SSO auth.',
   },
   {
     icon: LayersIcon,
@@ -63,8 +65,8 @@ const SKILLS = [
   },
   {
     icon: CodeIcon,
-    title: 'Full Stack & Python',
-    text: 'Next.js, React, Vue.js, TypeScript, Python, FastAPI and ONDC integrations.',
+    title: 'Python, FastAPI & Rails',
+    text: 'Python and FastAPI services, Ruby on Rails apps, plus Next.js, React and Vue.js front ends.',
   },
   {
     icon: SparkIcon,
@@ -114,7 +116,7 @@ const PROJECTS = [
   },
 ];
 
-const ORBIT = ['GCP', 'NestJS', 'Node.js', 'React', 'Docker', 'Redis'];
+const ORBIT = ['GCP', 'NestJS', 'Python', 'FastAPI', 'Rails', 'Node.js', 'React', 'Docker'];
 
 function usePrefersReducedMotion() {
   const [reduced, setReduced] = useState(false);
@@ -298,8 +300,9 @@ function Hero() {
             <Typewriter words={ROLES} />
           </p>
           <p className={clsx(styles.heroLead, styles.fadeUp)} style={{animationDelay: '240ms'}}>
-            I design and lead secure, scalable cloud platforms on Google Cloud: Node.js and NestJS
-            microservices, REST APIs and CI/CD for enterprise banking and consumer apps.
+            I design and lead secure, scalable cloud platforms on Google Cloud: Node.js, NestJS,
+            Python/FastAPI and Ruby on Rails services, REST APIs and CI/CD for enterprise banking
+            and consumer apps.
           </p>
           <p className={clsx(styles.heroMeta, styles.fadeUp)} style={{animationDelay: '300ms'}}>
             <PinIcon size={18} /> Mangaluru, Karnataka, India
@@ -474,7 +477,7 @@ export default function Home() {
   return (
     <Layout
       title="Cloud Specialist & Full Stack Lead"
-      description="Vimal Raj S: Cloud Specialist and Full Stack Lead with 8.5+ years building secure, scalable GCP platforms.">
+      description="Vimal Raj S: Cloud Specialist and Full Stack Lead with 8.5+ years building secure, scalable GCP platforms with Node.js, Python/FastAPI and Ruby on Rails.">
       <Hero />
       <main>
         <Stats />
